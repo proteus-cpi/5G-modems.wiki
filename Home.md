@@ -16,6 +16,8 @@ message log on 20.04 LTS
 [36466.760943] cdc_mbim 3-7:1.1 wwp0s20u7i1: renamed from wwan0
 ```
 
+## Jetson Nano
+
 On 18.04 LTS Jetson
 
 ```
@@ -41,3 +43,28 @@ On 18.04 LTS Jetson
 ```
 
 The ttyUSB1 port is not enabled!
+
+```
+root@jetson-nano:~# lsmod
+Module                  Size  Used by
+cdc_mbim                9413  0
+option                 45220  0
+cdc_wdm                18279  2 cdc_mbim
+usb_wwan               14340  1 option
+fuse                  121035  3
+bnep                   19334  2
+zram                   30073  4
+overlay                55209  0
+userspace_alert         6761  0
+nvgpu                1737128  33
+spidev                 14763  0
+bluedroid_pm           16187  0
+ip_tables              21421  0
+x_tables               38144  1 ip_tables
+```
+
+```
+root@jetson-nano:~# ls -l /dev/ttyUSB?
+crw-rw---- 1 root dialout 188, 0 Apr 26 11:12 /dev/ttyUSB0
+```
+

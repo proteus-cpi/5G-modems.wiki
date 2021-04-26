@@ -1,4 +1,6 @@
-message log on 20.04 LTS
+
+Ubuntu  18.04 LTS x86_64 server
+
 ```
 [36466.538329] usb 3-7: new high-speed USB device number 41 using xhci_hcd
 [36466.688808] usb 3-7: New USB device found, idVendor=1e2d, idProduct=00b3, bcdDevice= 4.14
